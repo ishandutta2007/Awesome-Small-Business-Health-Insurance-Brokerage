@@ -58,7 +58,7 @@ The **U.S. small group health insurance brokerage market** serves ~6M small busi
 
 ## Open-Source GitHub Projects 🌐
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|---------|-------------|
 | **[n8n](https://github.com/n8n-io/n8n)** | [![Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social)](https://github.com/n8n-io/n8n/stargazers) | Fair-code/open-source workflow automation tool used to automate open-enrollment deadline reminders, new-hire eligibility alerts, and payroll deduction syncs. |
 | **[Appsmith](https://github.com/appsmithorg/appsmith)** | [![Stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social)](https://github.com/appsmithorg/appsmith/stargazers) | Open-source internal tool builder used to assemble custom employee open-enrollment portals, side-by-side plan comparison calculators, and HR audit dashboards. |
@@ -86,7 +86,7 @@ The **U.S. small group health insurance brokerage market** serves ~6M small busi
 | **[PolicyEngine (PolicyEngine US / UK)](https://github.com/PolicyEngine/policyengine-us)** | [![Stars](https://img.shields.io/github/stars/PolicyEngine/policyengine-us?style=social)](https://github.com/PolicyEngine/policyengine-us/stargazers) | Open-source tax and healthcare subsidy microsimulation modeling ACA marketplace rules and pre-tax deduction impacts. |
 | **[NocoDB](https://github.com/nocodb/nocodb)** | [![Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social)](https://github.com/nocodb/nocodb/stargazers) | Airtable alternative turning SQL databases into collaborative employee census trackers, renewal calendars, and carrier reconciliation tables. |
 
-> **Table sorted by GitHub Stars — Descending** ⭐
+> **Table sorted by GitHub_Stars — Descending** ⭐
 
 ### Additional Strong Open-Source Options ➕
 
